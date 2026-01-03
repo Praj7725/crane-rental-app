@@ -1,0 +1,269 @@
+// ============================================
+// src/app/pages/equipments/equipments.component.scss
+// ============================================
+
+// Page Header
+.page-header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 5rem 0 3rem;
+  color: #fff;
+  text-align: center;
+
+  .page-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+
+  .page-subtitle {
+    font-size: 1.25rem;
+    opacity: 0.9;
+  }
+}
+
+// Equipments Section
+.equipments-section {
+  padding: 5rem 0;
+  background: #f8f9fa;
+
+  .equipment-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 100%;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(0, 0, 0, 0.05);
+
+    &:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+      border-color: #ffa500;
+
+      .equipment-icon {
+        transform: scale(1.15);
+      }
+
+      .capacity-badge {
+        background: #ffa500;
+        transform: scale(1.05);
+      }
+    }
+
+    .equipment-image {
+      background: linear-gradient(135deg, #e9ecef 0%, #f8f9fa 100%);
+      padding: 3rem 2rem;
+      text-align: center;
+      position: relative;
+
+      .equipment-icon {
+        font-size: 5rem;
+        transition: transform 0.3s ease;
+      }
+
+      .capacity-badge {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        background: #1a1a2e;
+        color: #fff;
+        padding: 0.5rem 1rem;
+        border-radius: 50px;
+        font-weight: 700;
+        font-size: 0.9rem;
+        transition: all 0.3s ease;
+      }
+    }
+
+    .equipment-content {
+      padding: 1.5rem;
+
+      .equipment-name {
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: #1a1a2e;
+        margin-bottom: 1rem;
+        min-height: 50px;
+        display: flex;
+        align-items: center;
+      }
+
+      .equipment-specs {
+        margin-bottom: 1rem;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+
+        .spec-item {
+          display: flex;
+          justify-content: space-between;
+          margin-bottom: 0.5rem;
+
+          .spec-label {
+            color: #6c757d;
+            font-size: 0.9rem;
+          }
+
+          .spec-value {
+            color: #1a1a2e;
+            font-weight: 600;
+          }
+        }
+      }
+
+      .equipment-features {
+        list-style: none;
+        padding: 0;
+        margin-bottom: 1.5rem;
+
+        li {
+          padding: 0.4rem 0;
+          padding-left: 1.5rem;
+          position: relative;
+          color: #495057;
+          font-size: 0.9rem;
+
+          &::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #ffa500;
+            font-weight: bold;
+          }
+        }
+      }
+
+      .btn {
+        border-radius: 50px;
+        padding: 0.75rem 1.5rem;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+        border: none;
+
+        &:hover {
+          transform: scale(1.05);
+          box-shadow: 0 5px 15px rgba(255, 165, 0, 0.4);
+        }
+      }
+    }
+  }
+}
+
+// Features Section
+.features-section {
+  padding: 5rem 0;
+
+  .section-header {
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: #6c757d;
+    }
+  }
+
+  .feature-box {
+    background: #fff;
+    padding: 2.5rem 2rem;
+    border-radius: 15px;
+    text-align: center;
+    height: 100%;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      border-color: #ffa500;
+
+      .feature-icon {
+        transform: scale(1.15);
+      }
+    }
+
+    .feature-icon {
+      font-size: 3.5rem;
+      margin-bottom: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    .feature-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+    }
+
+    .feature-text {
+      color: #6c757d;
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+  }
+}
+
+// CTA Section
+.cta-section {
+  padding: 4rem 0;
+  background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+  color: #fff;
+
+  .cta-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+
+    @media (max-width: 768px) {
+      font-size: 2rem;
+    }
+  }
+
+  .cta-text {
+    font-size: 1.2rem;
+    opacity: 0.95;
+    margin-bottom: 0;
+  }
+
+  .btn-light {
+    padding: 0.875rem 2.5rem;
+    font-weight: 700;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    border: 2px solid #fff;
+
+    &:hover {
+      background: #fff;
+      color: #ffa500;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .cta-section {
+    text-align: center;
+
+    .btn-light {
+      margin-top: 1.5rem;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: 3rem 0 2rem;
+
+    .page-title {
+      font-size: 2rem;
+    }
+  }
+
+  .equipments-section .equipment-card .equipment-content .equipment-name {
+    min-height: auto;
+  }
+}

@@ -1,0 +1,355 @@
+// ============================================
+// src/app/pages/about/about.component.scss
+// ============================================
+
+// Page Header
+.page-header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 5rem 0 3rem;
+  color: #fff;
+  text-align: center;
+
+  .page-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+
+  .page-subtitle {
+    font-size: 1.25rem;
+    opacity: 0.9;
+  }
+}
+
+// Overview Section
+.overview-section {
+  padding: 5rem 0;
+
+  .overview-image {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 20px;
+    padding: 4rem;
+    text-align: center;
+
+    .large-icon {
+      font-size: 15rem;
+    }
+  }
+
+  .section-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 1.5rem;
+  }
+
+  .section-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #495057;
+    margin-bottom: 1.5rem;
+  }
+
+  .overview-stats {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+
+    .stat-item {
+      h3 {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: #ffa500;
+        margin-bottom: 0.25rem;
+      }
+
+      p {
+        color: #6c757d;
+        margin-bottom: 0;
+        font-weight: 500;
+      }
+    }
+  }
+}
+
+// Mission & Vision Section
+.mission-vision-section {
+  padding: 5rem 0;
+  background: #f8f9fa;
+
+  .mv-card {
+    background: #fff;
+    padding: 3rem;
+    border-radius: 20px;
+    height: 100%;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    &.mission-card {
+      border-color: rgba(255, 165, 0, 0.2);
+
+      &:hover {
+        border-color: #ffa500;
+      }
+    }
+
+    &.vision-card {
+      border-color: rgba(26, 26, 46, 0.2);
+
+      &:hover {
+        border-color: #1a1a2e;
+      }
+    }
+
+    .mv-icon {
+      font-size: 4rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .mv-title {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+    }
+
+    .mv-text {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #495057;
+      margin-bottom: 1.5rem;
+    }
+
+    .mv-list {
+      list-style: none;
+      padding: 0;
+
+      li {
+        padding: 0.5rem 0;
+        padding-left: 1.75rem;
+        position: relative;
+        color: #495057;
+
+        &::before {
+          content: '✓';
+          position: absolute;
+          left: 0;
+          color: #ffa500;
+          font-weight: bold;
+          font-size: 1.25rem;
+        }
+      }
+    }
+  }
+}
+
+// Timeline Section
+.timeline-section {
+  padding: 5rem 0;
+
+  .section-header {
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: #6c757d;
+    }
+  }
+
+  .timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+
+    &::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 4px;
+      height: 100%;
+      background: linear-gradient(180deg, #ffa500, #ff8c00);
+
+      @media (max-width: 768px) {
+        left: 20px;
+      }
+    }
+
+    .timeline-item {
+      margin-bottom: 3rem;
+      position: relative;
+
+      &::before {
+        content: '';
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 20px;
+        height: 20px;
+        background: #ffa500;
+        border: 4px solid #fff;
+        border-radius: 50%;
+        box-shadow: 0 0 0 4px rgba(255, 165, 0, 0.2);
+        z-index: 1;
+
+        @media (max-width: 768px) {
+          left: 20px;
+        }
+      }
+
+      .timeline-content {
+        width: calc(50% - 40px);
+
+        &.left {
+          text-align: right;
+          margin-right: auto;
+          padding-right: 40px;
+
+          @media (max-width: 768px) {
+            width: calc(100% - 60px);
+            text-align: left;
+            margin-left: 60px;
+            padding-right: 0;
+          }
+        }
+
+        &.right {
+          margin-left: auto;
+          padding-left: 40px;
+
+          @media (max-width: 768px) {
+            width: calc(100% - 60px);
+            margin-left: 60px;
+            padding-left: 0;
+          }
+        }
+
+        .timeline-year {
+          font-size: 2rem;
+          font-weight: 800;
+          color: #ffa500;
+          margin-bottom: 0.5rem;
+        }
+
+        .timeline-card {
+          background: #fff;
+          padding: 1.5rem;
+          border-radius: 15px;
+          box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+          border: 1px solid rgba(0, 0, 0, 0.05);
+          transition: all 0.3s ease;
+
+          &:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+          }
+
+          .timeline-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 0.5rem;
+          }
+
+          .timeline-description {
+            color: #6c757d;
+            margin-bottom: 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+// Values Section
+.values-section {
+  padding: 5rem 0;
+  background: #f8f9fa;
+
+  .section-header {
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: #6c757d;
+    }
+  }
+
+  .value-card {
+    background: #fff;
+    padding: 2.5rem 2rem;
+    border-radius: 15px;
+    text-align: center;
+    height: 100%;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+
+    &:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+      border-color: #ffa500;
+
+      .value-icon {
+        transform: scale(1.15);
+      }
+    }
+
+    .value-icon {
+      font-size: 3.5rem;
+      margin-bottom: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    .value-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+    }
+
+    .value-text {
+      color: #6c757d;
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: 3rem 0 2rem;
+
+    .page-title {
+      font-size: 2rem;
+    }
+
+    .page-subtitle {
+      font-size: 1.1rem;
+    }
+  }
+
+  .overview-section .overview-image {
+    padding: 3rem;
+    margin-bottom: 2rem;
+
+    .large-icon {
+      font-size: 8rem;
+    }
+  }
+}

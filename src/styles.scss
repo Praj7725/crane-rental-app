@@ -1,1 +1,249 @@
 /* You can add global styles to this file, and also import other style files */
+// ============================================
+// src/styles.scss - Global Styles
+// ============================================
+
+// Import Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+// Global Variables
+:root {
+  --primary-color: #ffa500;
+  --secondary-color: #1a1a2e;
+  --dark-bg: #16213e;
+  --light-bg: #f8f9fa;
+  --text-dark: #1a1a2e;
+  --text-light: #6c757d;
+  --success-color: #28a745;
+  --border-radius: 15px;
+  --transition: all 0.3s ease;
+}
+
+// Typography variables (centralized)
+$font-stack: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !default;
+$base-font-size: 1rem !default; // 16px
+$base-line-height: 1.6 !default;
+$heading-weight: 600 !default;
+$body-weight: 400 !default;
+$h1-size: 2.4rem !default; // ~38px
+$h2-size: 1.8rem !default; // ~29px
+$h3-size: 1.4rem !default; // ~22px
+
+$bp-tablet: 768px !default;
+$bp-desktop: 1200px !default;
+
+// Global Reset & Base Styles
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-stack;
+  font-size: $base-font-size;
+  line-height: $base-line-height;
+  color: var(--text-dark);
+  background: #fff;
+  overflow-x: hidden;
+}
+
+// Typography
+h1, h2, h3, h4, h5, h6 {
+  font-weight: $heading-weight;
+  line-height: 1.25;
+  margin-top: 0;
+  margin-bottom: 0.6rem;
+}
+
+// Heading scales
+h1 { font-size: $h1-size; }
+h2 { font-size: $h2-size; }
+h3 { font-size: $h3-size; }
+
+p {
+  margin-bottom: 1rem;
+  font-weight: $body-weight;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-dark);
+}
+
+a {
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+// Utility Classes
+.section-padding {
+  padding: 5rem 0;
+}
+
+.text-primary-custom {
+  color: var(--primary-color);
+}
+
+.bg-primary-custom {
+  background: var(--primary-color);
+}
+
+// Button Overrides
+.btn {
+  font-weight: 600;
+  padding: 0.6rem 1.125rem; /* slightly reduced */
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  transition: var(--transition);
+  min-height: 2.4rem;
+  display: inline-flex;
+  align-items: center;
+
+  &:focus {
+    box-shadow: none;
+  }
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+  border: none;
+
+  &:hover {
+    background: linear-gradient(135deg, #ff8c00 0%, #e67e00 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  }
+}
+
+// Form Controls
+.form-control {
+  border-radius: 0.625rem;
+  border: 1px solid #e9ecef;
+  padding: 0.6rem 0.9rem;
+
+  &:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.12rem rgba(255, 165, 0, 0.08);
+  }
+}
+
+// Card Styles
+.card {
+  border: none;
+  border-radius: var(--border-radius);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: var(--transition);
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  }
+}
+
+// Animation Classes
+.fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-in-left {
+  animation: slideInLeft 0.5s ease-out;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+// Scrollbar Styling
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+  border-radius: 5px;
+
+  &:hover {
+    background: linear-gradient(135deg, #ff8c00 0%, #e67e00 100%);
+  }
+}
+
+// Responsive Utilities
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 3rem 0;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+  }
+}
+
+// Loading Spinner (Optional)
+.spinner {
+  border: 4px solid rgba(255, 165, 0, 0.1);
+  border-top: 4px solid var(--primary-color);
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+// Selection Color
+::selection {
+  background: var(--primary-color);
+  color: #fff;
+}
+
+::-moz-selection {
+  background: var(--primary-color);
+  color: #fff;
+}
+
+// Focus Visible
+*:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+// Smooth Transitions
+* {
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}

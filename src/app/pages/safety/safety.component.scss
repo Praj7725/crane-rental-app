@@ -1,0 +1,204 @@
+// Page Header
+.page-header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 5rem 0 3rem;
+  color: #fff;
+  text-align: center;
+
+  .page-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+
+  .page-subtitle {
+    font-size: 1.25rem;
+    opacity: 0.9;
+  }
+}
+
+// Zero Accident Section
+.zero-accident-section {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+
+  .zero-accident-card {
+    text-align: center;
+    color: #fff;
+
+    .trophy-icon {
+      font-size: 6rem;
+      margin-bottom: 1.5rem;
+      animation: bounce 2s infinite;
+    }
+
+    .zero-title {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
+    .zero-text {
+      font-size: 1.2rem;
+      max-width: 800px;
+      margin: 0 auto 2rem;
+      opacity: 0.95;
+    }
+
+    .stats-row {
+      display: flex;
+      justify-content: center;
+      gap: 4rem;
+      flex-wrap: wrap;
+      margin-top: 3rem;
+
+      .stat {
+        h3 {
+          font-size: 4rem;
+          font-weight: 800;
+          margin-bottom: 0.5rem;
+        }
+
+        p {
+          font-size: 1.2rem;
+          opacity: 0.95;
+        }
+      }
+    }
+  }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+// Policies Section
+.policies-section {
+  padding: 5rem 0;
+  background: #f8f9fa;
+
+  .section-header {
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: #6c757d;
+    }
+  }
+
+  .policy-card {
+    background: #fff;
+    padding: 2.5rem 2rem;
+    border-radius: 20px;
+    height: 100%;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(0, 0, 0, 0.05);
+
+    &:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+      border-color: #ffa500;
+
+      .policy-icon {
+        transform: scale(1.15);
+      }
+    }
+
+    .policy-icon {
+      font-size: 4rem;
+      margin-bottom: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    .policy-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+    }
+
+    .policy-description {
+      color: #6c757d;
+      line-height: 1.7;
+      margin-bottom: 0;
+    }
+  }
+}
+
+// Certifications Section
+.certifications-section {
+  padding: 5rem 0;
+
+  .section-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 1.5rem;
+  }
+
+  .section-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #495057;
+    margin-bottom: 2rem;
+  }
+
+  .certification-list {
+    list-style: none;
+    padding: 0;
+
+    li {
+      padding: 0.75rem 0;
+      padding-left: 2rem;
+      position: relative;
+      color: #495057;
+      font-size: 1.05rem;
+
+      &::before {
+        content: '✓';
+        position: absolute;
+        left: 0;
+        color: #ffa500;
+        font-weight: bold;
+        font-size: 1.5rem;
+      }
+    }
+  }
+
+  .certification-badges {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+
+    .badge-item {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      padding: 2.5rem 2rem;
+      border-radius: 20px;
+      text-align: center;
+      transition: all 0.3s ease;
+
+      &:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      }
+
+      .badge-icon {
+        font-size: 4rem;
+        margin-bottom: 1rem;
+      }
+
+      p {
+        color: #fff;
+        font-weight: 600;
+        margin-bottom: 0;
+        font-size: 1.1rem;
+      }
+    }
+  }
+}

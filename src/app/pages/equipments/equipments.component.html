@@ -1,0 +1,96 @@
+<!-- Page Header -->
+<section class="page-header">
+  <div class="container">
+    <h1 class="page-title" [@fadeIn]>Our Equipment Fleet</h1>
+    <p class="page-subtitle" [@fadeIn]>Modern, well-maintained cranes for every project requirement</p>
+  </div>
+</section>
+
+<!-- Equipment Grid -->
+<section class="equipments-section">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6" *ngFor="let equipment of equipments" [@fadeIn]>
+        <div class="equipment-card">
+          <div class="equipment-image">
+            <span class="equipment-icon">{{ equipment.icon }}</span>
+            <div class="capacity-badge">{{ equipment.capacity }}</div>
+          </div>
+          <div class="equipment-content">
+            <h4 class="equipment-name">{{ equipment.name }}</h4>
+            <div class="equipment-specs">
+              <div class="spec-item" *ngIf="equipment.boom">
+                <span class="spec-label">Boom Length:</span>
+                <span class="spec-value">{{ equipment.boom }}</span>
+              </div>
+              <div class="spec-item" *ngIf="equipment.height">
+                <span class="spec-label">Max Height:</span>
+                <span class="spec-value">{{ equipment.height }}</span>
+              </div>
+            </div>
+            <ul class="equipment-features">
+              <li *ngFor="let feature of equipment.features">{{ feature }}</li>
+            </ul>
+            <a routerLink="/contact" class="btn btn-primary btn-sm w-100">Request Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features-section">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <h2 class="section-title">Equipment Advantages</h2>
+      <p class="section-subtitle">Why our fleet stands out in the industry</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6" [@fadeIn]>
+        <div class="feature-box">
+          <div class="feature-icon">🔧</div>
+          <h4 class="feature-title">Regular Maintenance</h4>
+          <p class="feature-text">All equipment undergoes scheduled maintenance and inspections</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6" [@fadeIn]>
+        <div class="feature-box">
+          <div class="feature-icon">✅</div>
+          <h4 class="feature-title">Certified Fleet</h4>
+          <p class="feature-text">Fully certified and compliant with safety regulations</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6" [@fadeIn]>
+        <div class="feature-box">
+          <div class="feature-icon">📊</div>
+          <h4 class="feature-title">Modern Technology</h4>
+          <p class="feature-text">Latest models with advanced control systems</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6" [@fadeIn]>
+        <div class="feature-box">
+          <div class="feature-icon">👨‍🔧</div>
+          <h4 class="feature-title">Expert Operators</h4>
+          <p class="feature-text">Skilled professionals trained on each equipment type</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-8" [@fadeIn]>
+        <h2 class="cta-title">Need Help Choosing the Right Equipment?</h2>
+        <p class="cta-text">Our experts will help you select the perfect crane for your project</p>
+      </div>
+      <div class="col-lg-4 text-lg-end" [@fadeIn]>
+        <a routerLink="/contact" class="btn btn-light btn-lg">Get Expert Advice</a>
+      </div>
+    </div>
+  </div>
+</section>

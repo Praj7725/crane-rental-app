@@ -1,0 +1,307 @@
+.hero-section {
+  position: relative;
+  min-height: 40rem; /* ~640px */
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: #fff;
+  overflow: hidden;
+  padding: 3rem 0;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><path d="M0,300 Q300,100 600,300 T1200,300 L1200,600 L0,600 Z" fill="rgba(255,165,0,0.05)"/></svg>') no-repeat bottom;
+    background-size: cover;
+    z-index: -1;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(rgba(0,0,0,0.62), rgba(0,0,0,0.36));
+    z-index: 1;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 3;
+    padding: 2.5rem 0;
+  }
+
+  .hero-title {
+    font-size: 2.4rem;
+    font-weight: 600;
+    line-height: 1.18;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #fff 0%, #ffa500 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+
+    @media (max-width: 1199px) {
+      font-size: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      font-size: 1.6rem;
+      margin-bottom: 0.75rem;
+    }
+  }
+
+  .hero-description {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 1.25rem;
+    opacity: 0.95;
+    max-width: 46rem;
+    word-wrap: break-word;
+  }
+
+  .hero-buttons {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+
+    .btn {
+      padding: 0.55rem 1.1rem;
+      font-weight: 600;
+      border-radius: 0.5rem;
+      font-size: 0.98rem;
+      transition: all 0.2s ease;
+
+      &.btn-primary {
+        background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+        border: none;
+
+        &:hover {
+          transform: translateY(-1px);
+          box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+        }
+      }
+
+      &.btn-outline-light {
+        border: 1.5px solid rgba(255,255,255,0.95);
+        color: #fff;
+
+        &:hover {
+          background: #fff;
+          color: #1a1a2e;
+          transform: translateY(-1px);
+        }
+      }
+    }
+  }
+}
+
+// Features Section
+.features-section {
+  padding: 4rem 0;
+  background: #f8f9fa;
+
+  .section-header {
+    .section-title {
+      font-size: 1.9rem;
+      font-weight: 600;
+      color: #1a1a2e;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-subtitle {
+      font-size: 1rem;
+      color: #6c757d;
+    }
+  }
+
+  .feature-card {
+    background: #fff;
+    padding: 1.6rem 1.25rem;
+    border-radius: 0.9rem;
+    text-align: center;
+    transition: all 0.18s ease;
+    height: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+      border-color: rgba(255,165,0,0.14);
+
+      .feature-icon { transform: scale(1.06); }
+    }
+
+    .feature-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      transition: transform 0.18s ease;
+    }
+
+    .feature-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #1a1a2e;
+      margin-bottom: 0.5rem;
+    }
+
+    .feature-description {
+      color: #6c757d;
+      line-height: 1.5;
+      margin-bottom: 0;
+      font-size: 0.95rem;
+    }
+  }
+}
+
+// Stats Section
+.stats-section {
+  padding: 3.25rem 0;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #fff;
+
+  .stat-card {
+    padding: 1.1rem;
+
+    .stat-number {
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: #ffa500;
+      margin-bottom: 0.25rem;
+    }
+
+    .stat-label {
+      font-size: 0.98rem;
+      opacity: 0.9;
+      margin-bottom: 0;
+    }
+  }
+}
+
+// Equipment Preview Section
+
+.equipment-preview-section {
+  padding: 4rem 0;
+
+  .section-header {
+    .section-title {
+      font-size: 1.9rem;
+      font-weight: 600;
+      color: #1a1a2e;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-subtitle {
+      font-size: 1rem;
+      color: #6c757d;
+    }
+  }
+
+  .equipment-card {
+    background: #fff;
+    border-radius: 0.9rem;
+    overflow: hidden;
+    transition: all 0.18s ease;
+    height: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+
+      .equipment-icon { transform: scale(1.06); }
+    }
+
+    .equipment-image {
+      background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+      padding: 2rem 1.25rem;
+      text-align: center;
+
+      .equipment-icon { font-size: 3.6rem; transition: transform 0.18s ease; }
+    }
+
+    .equipment-info { padding: 1rem; }
+
+    .equipment-name {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #1a1a2e;
+      margin-bottom: 0.4rem;
+    }
+
+    .equipment-capacity { color: #6c757d; margin-bottom: 0.8rem; font-size: 0.95rem; }
+
+    .btn { border-radius: 0.5rem; padding: 0.45rem 1rem; font-weight: 600; }
+  }
+}
+
+// CTA Section
+.cta-section {
+  padding: 3.25rem 0;
+  background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+  color: #fff;
+
+  .cta-title {
+    font-size: 1.9rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+
+    @media (max-width: 768px) { font-size: 1.5rem; }
+  }
+
+  .cta-text { font-size: 1rem; opacity: 0.95; margin-bottom: 0; }
+
+  .btn-light {
+    padding: 0.6rem 1.25rem;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    transition: all 0.2s ease;
+    border: 1.5px solid #fff;
+
+    &:hover {
+      background: #fff;
+      color: #ffa500;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    }
+  }
+}
+
+@media (max-width: 1199px) {
+  .hero-section { min-height: 34rem; padding: 2.25rem 0; }
+  .features-section { padding: 3rem 0; }
+  .equipment-preview-section { padding: 3rem 0; }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 28rem;
+    padding: 1.75rem 0;
+    background-position: center;
+  }
+
+  .hero-content { padding: 1rem 0; }
+
+  .hero-title { font-size: 1.6rem; }
+  .hero-description { font-size: 0.98rem; max-width: 100%; }
+
+  .features-section .feature-card { padding: 1.1rem; }
+  .feature-icon { font-size: 2.4rem; }
+
+  .equipment-image { padding: 1.5rem 1rem; }
+  .equipment-card .equipment-icon { font-size: 3rem; }
+
+  .cta-section { padding: 2rem 0; text-align: left; }
+  .cta-section .btn-light { margin-top: 1rem; }
+
+  /* Mobile play overlay shown only on mobile */
+  .mobile-play-overlay { display: flex; }
+}
+
+/* Hide mobile play overlay by default on larger screens */
+.mobile-play-overlay { display: none; }

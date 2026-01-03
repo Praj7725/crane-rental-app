@@ -1,0 +1,83 @@
+<!-- Page Header -->
+<section class="page-header">
+  <div class="container">
+    <h1 class="page-title" [@fadeIn]>Our Clients</h1>
+    <p class="page-subtitle" [@fadeIn]>Trusted by industry leaders across India</p>
+  </div>
+</section>
+
+<!-- Client Logos -->
+<section class="clients-section">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <h2 class="section-title">Companies We Work With</h2>
+      <p class="section-subtitle">Proud to serve India's leading construction and infrastructure companies</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-4 col-6" *ngFor="let client of clientLogos" [@fadeIn]>
+        <div class="client-card">
+          <div class="client-icon">{{ client.icon }}</div>
+          <h5 class="client-name">{{ client.name }}</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials-section">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <h2 class="section-title">Client Testimonials</h2>
+      <p class="section-subtitle">What our clients say about us</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6" *ngFor="let testimonial of testimonials" [@fadeIn]>
+        <div class="testimonial-card">
+          <div class="rating">
+            <span class="star" *ngFor="let i of [1,2,3,4,5]">⭐</span>
+          </div>
+          <p class="testimonial-text">"{{ testimonial.text }}"</p>
+          <div class="testimonial-author">
+            <h5 class="author-name">{{ testimonial.name }}</h5>
+            <p class="author-position">{{ testimonial.position }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="client-stats-section">
+  <div class="container">
+    <div class="row text-center">
+      <div class="col-lg-3 col-6 mb-4 mb-lg-0" [@fadeIn]>
+        <div class="stat-box">
+          <h3>100+</h3>
+          <p>Active Clients</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6 mb-4 mb-lg-0" [@fadeIn]>
+        <div class="stat-box">
+          <h3>500+</h3>
+          <p>Projects Delivered</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6" [@fadeIn]>
+        <div class="stat-box">
+          <h3>98%</h3>
+          <p>Client Satisfaction</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6" [@fadeIn]>
+        <div class="stat-box">
+          <h3>85%</h3>
+          <p>Repeat Business</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

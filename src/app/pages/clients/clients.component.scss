@@ -1,0 +1,207 @@
+.page-header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 5rem 0 3rem;
+  color: #fff;
+  text-align: center;
+
+  .page-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+
+  .page-subtitle {
+    font-size: 1.25rem;
+    opacity: 0.9;
+  }
+}
+
+// Clients Section
+.clients-section {
+  padding: 5rem 0;
+  background: #f8f9fa;
+
+  .section-header {
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: #6c757d;
+    }
+  }
+
+  .client-card {
+    background: #fff;
+    padding: 3rem 2rem;
+    border-radius: 20px;
+    text-align: center;
+    height: 100%;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(0, 0, 0, 0.05);
+
+    &:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+      border-color: #ffa500;
+
+      .client-icon {
+        transform: scale(1.2);
+      }
+    }
+
+    .client-icon {
+      font-size: 5rem;
+      margin-bottom: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    .client-name {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 0;
+    }
+  }
+}
+
+// Testimonials Section
+.testimonials-section {
+  padding: 5rem 0;
+
+  .section-header {
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: #6c757d;
+    }
+  }
+
+  .testimonial-card {
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 20px;
+    height: 100%;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(0, 0, 0, 0.05);
+    position: relative;
+
+    &::before {
+      content: '"';
+      position: absolute;
+      top: 1rem;
+      left: 1.5rem;
+      font-size: 6rem;
+      color: rgba(255, 165, 0, 0.1);
+      font-family: Georgia, serif;
+      line-height: 1;
+    }
+
+    &:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+      border-color: #ffa500;
+    }
+
+    .rating {
+      margin-bottom: 1.5rem;
+
+      .star {
+        font-size: 1.25rem;
+      }
+    }
+
+    .testimonial-text {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #495057;
+      margin-bottom: 2rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .testimonial-author {
+      border-top: 2px solid rgba(0, 0, 0, 0.1);
+      padding-top: 1.5rem;
+
+      .author-name {
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: #1a1a2e;
+        margin-bottom: 0.25rem;
+      }
+
+      .author-position {
+        color: #6c757d;
+        font-size: 0.95rem;
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+// Client Stats Section
+.client-stats-section {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+
+  .stat-box {
+    padding: 2rem;
+
+    h3 {
+      font-size: 4rem;
+      font-weight: 800;
+      color: #ffa500;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 0;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: 3rem 0 2rem;
+
+    .page-title {
+      font-size: 2rem;
+    }
+  }
+
+  .zero-accident-section .zero-accident-card {
+    .trophy-icon {
+      font-size: 4rem;
+    }
+
+    .zero-title {
+      font-size: 2rem;
+    }
+
+    .stats-row {
+      gap: 2rem;
+
+      .stat h3 {
+        font-size: 2.5rem;
+      }
+    }
+  }
+
+  .certifications-section .certification-badges {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}

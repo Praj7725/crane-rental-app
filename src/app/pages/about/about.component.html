@@ -1,0 +1,188 @@
+<!-- Page Header -->
+<section class="page-header">
+  <div class="container">
+    <h1 class="page-title" [@fadeIn]>About Us</h1>
+    <p class="page-subtitle" [@fadeIn]>Building Success Through Excellence and Innovation</p>
+  </div>
+</section>
+
+<!-- Company Overview -->
+<section class="overview-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-4 mb-lg-0" [@fadeIn]>
+        <div class="overview-image">
+          <span class="large-icon">🏗️</span>
+        </div>
+      </div>
+      <div class="col-lg-6" [@fadeIn]>
+        <h2 class="section-title">Leading Crane Rental Company in India</h2>
+        <p class="section-text">
+          Since 2003, Premium Cranes has been at the forefront of providing world-class crane rental 
+          and heavy equipment services across India. With over two decades of industry experience, 
+          we have established ourselves as a trusted partner for construction, infrastructure, 
+          and industrial projects of all scales.
+        </p>
+        <p class="section-text">
+          Our commitment to safety, reliability, and customer satisfaction has earned us the trust 
+          of hundreds of clients, from small contractors to large multinational corporations. 
+          We pride ourselves on delivering solutions that exceed expectations while maintaining 
+          the highest standards of operational excellence.
+        </p>
+        <div class="overview-stats">
+          <div class="stat-item">
+            <h3>20+</h3>
+            <p>Years of Excellence</p>
+          </div>
+          <div class="stat-item">
+            <h3>150+</h3>
+            <p>Modern Equipment</p>
+          </div>
+          <div class="stat-item">
+            <h3>500+</h3>
+            <p>Projects Delivered</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Mission & Vision -->
+<section class="mission-vision-section">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-6" [@fadeIn]>
+        <div class="mv-card mission-card">
+          <div class="mv-icon">🎯</div>
+          <h3 class="mv-title">Our Mission</h3>
+          <p class="mv-text">
+            To provide safe, reliable, and cost-effective crane rental solutions that empower 
+            our clients to complete their projects on time and within budget. We strive to be 
+            the preferred partner by maintaining the highest standards of equipment quality, 
+            operator expertise, and customer service.
+          </p>
+          <ul class="mv-list">
+            <li>Deliver exceptional value to our clients</li>
+            <li>Maintain zero-accident safety record</li>
+            <li>Invest in latest technology and equipment</li>
+            <li>Foster a culture of continuous improvement</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-6" [@fadeIn]>
+        <div class="mv-card vision-card">
+          <div class="mv-icon">🔭</div>
+          <h3 class="mv-title">Our Vision</h3>
+          <p class="mv-text">
+            To be India's most trusted and innovative crane rental company, setting industry 
+            benchmarks for safety, efficiency, and customer satisfaction. We envision a future 
+            where our services enable infrastructure development and industrial growth across 
+            the nation.
+          </p>
+          <ul class="mv-list">
+            <li>Expand our fleet to 300+ cranes by 2030</li>
+            <li>Achieve pan-India coverage and presence</li>
+            <li>Pioneer sustainable lifting solutions</li>
+            <li>Develop next-generation operators and leaders</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Timeline -->
+<section class="timeline-section">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <h2 class="section-title">Our Journey</h2>
+      <p class="section-subtitle">Two decades of growth and excellence</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item" *ngFor="let milestone of milestones; let i = index" [@fadeIn]>
+        <div class="timeline-content" [class.left]="i % 2 === 0" [class.right]="i % 2 !== 0">
+          <div class="timeline-year">{{ milestone.year }}</div>
+          <div class="timeline-card">
+            <h4 class="timeline-title">{{ milestone.title }}</h4>
+            <p class="timeline-description">{{ milestone.description }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Values Section -->
+<section class="values-section">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <h2 class="section-title">Our Core Values</h2>
+      <p class="section-subtitle">Principles that guide everything we do</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6" [@fadeIn]>
+        <div class="value-card">
+          <div class="value-icon">🛡️</div>
+          <h4 class="value-title">Safety First</h4>
+          <p class="value-text">
+            Safety is non-negotiable. We maintain rigorous protocols and invest in training 
+            to ensure zero accidents on every project.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6" [@fadeIn]>
+        <div class="value-card">
+          <div class="value-icon">⚡</div>
+          <h4 class="value-title">Excellence</h4>
+          <p class="value-text">
+            We pursue excellence in every aspect of our operations, from equipment maintenance 
+            to customer service delivery.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6" [@fadeIn]>
+        <div class="value-card">
+          <div class="value-icon">🤝</div>
+          <h4 class="value-title">Integrity</h4>
+          <p class="value-text">
+            Honest, transparent communication and ethical business practices form the foundation 
+            of all our relationships.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6" [@fadeIn]>
+        <div class="value-card">
+          <div class="value-icon">🚀</div>
+          <h4 class="value-title">Innovation</h4>
+          <p class="value-text">
+            Continuously adopting new technologies and methods to improve efficiency and 
+            deliver better results for our clients.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6" [@fadeIn]>
+        <div class="value-card">
+          <div class="value-icon">💪</div>
+          <h4 class="value-title">Reliability</h4>
+          <p class="value-text">
+            Our clients trust us because we consistently deliver on our promises with 
+            dependable equipment and service.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6" [@fadeIn]>
+        <div class="value-card">
+          <div class="value-icon">🌟</div>
+          <h4 class="value-title">Customer Focus</h4>
+          <p class="value-text">
+            Understanding and exceeding client expectations through personalized service 
+            and dedicated support teams.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

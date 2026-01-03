@@ -1,0 +1,96 @@
+.header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+
+  .navbar {
+    padding: 1rem 0;
+  }
+
+  .navbar-brand {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+    transition: all 0.3s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      color: #ffa500;
+    }
+
+    .brand-icon {
+      font-size: 2rem;
+      margin-right: 0.5rem;
+    }
+
+    .brand-text {
+      background: linear-gradient(45deg, #fff, #ffa500);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+  }
+
+  .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    margin: 0 0.25rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 0;
+      height: 2px;
+      background: #ffa500;
+      transition: width 0.3s ease;
+    }
+
+    &:hover {
+      color: #ffa500;
+      background: rgba(255, 165, 0, 0.1);
+
+      &::after {
+        width: 80%;
+      }
+    }
+
+    &.active {
+      color: #ffa500;
+      background: rgba(255, 165, 0, 0.15);
+
+      &::after {
+        width: 80%;
+      }
+    }
+  }
+
+  .navbar-toggler {
+    border-color: rgba(255, 165, 0, 0.5);
+    
+    &:focus {
+      box-shadow: 0 0 0 0.2rem rgba(255, 165, 0, 0.25);
+    }
+  }
+}
+
+@media (max-width: 991px) {
+  .header .navbar-collapse {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: rgba(26, 26, 46, 0.95);
+    border-radius: 8px;
+  }
+
+  .header .nav-item {
+    margin: 0.25rem 0;
+  }
+}

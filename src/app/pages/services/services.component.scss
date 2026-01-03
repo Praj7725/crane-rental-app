@@ -1,0 +1,331 @@
+// ============================================
+// src/app/pages/services/services.component.scss
+// ============================================
+
+// Page Header
+.page-header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 5rem 0 3rem;
+  color: #fff;
+  text-align: center;
+
+  .page-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+
+  .page-subtitle {
+    font-size: 1.25rem;
+    opacity: 0.9;
+  }
+}
+
+// Services Section
+.services-section {
+  padding: 5rem 0;
+
+  .service-card {
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 20px;
+    height: 100%;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(0, 0, 0, 0.05);
+
+    &:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+      border-color: #ffa500;
+
+      .service-icon {
+        transform: scale(1.1);
+      }
+    }
+
+    .service-header {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+
+      .service-icon {
+        font-size: 4rem;
+        flex-shrink: 0;
+        transition: transform 0.3s ease;
+      }
+
+      .service-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #1a1a2e;
+        margin: 0;
+      }
+    }
+
+    .service-description {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #495057;
+      margin-bottom: 1.5rem;
+    }
+
+    .service-features {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 2rem;
+
+      li {
+        padding: 0.5rem 0;
+        padding-left: 1.75rem;
+        position: relative;
+        color: #495057;
+
+        &::before {
+          content: '✓';
+          position: absolute;
+          left: 0;
+          color: #ffa500;
+          font-weight: bold;
+          font-size: 1.25rem;
+        }
+      }
+    }
+
+    .btn {
+      border-radius: 50px;
+      padding: 0.75rem 2rem;
+      font-weight: 600;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: #ffa500;
+        color: #fff;
+        border-color: #ffa500;
+        transform: scale(1.05);
+      }
+    }
+  }
+}
+
+// Process Section
+.process-section {
+  padding: 5rem 0;
+  background: #f8f9fa;
+
+  .section-header {
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: #6c757d;
+    }
+  }
+
+  .process-card {
+    background: #fff;
+    padding: 2.5rem 2rem;
+    border-radius: 15px;
+    text-align: center;
+    height: 100%;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #ffa500, #ff8c00);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+
+      &::before {
+        transform: scaleX(1);
+      }
+
+      .process-number {
+        background: #ffa500;
+        color: #fff;
+        transform: scale(1.1);
+      }
+    }
+
+    .process-number {
+      width: 70px;
+      height: 70px;
+      background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: #1a1a2e;
+      margin: 0 auto 1.5rem;
+      transition: all 0.3s ease;
+    }
+
+    .process-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+    }
+
+    .process-description {
+      color: #6c757d;
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+  }
+}
+
+// Why Choose Section
+.why-choose-section {
+  padding: 5rem 0;
+
+  .section-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 2rem;
+  }
+
+  .feature-list {
+    .feature-item {
+      display: flex;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+
+      .feature-icon {
+        width: 50px;
+        height: 50px;
+        background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #fff;
+        flex-shrink: 0;
+      }
+
+      .feature-content {
+        h5 {
+          font-size: 1.2rem;
+          font-weight: 700;
+          color: #1a1a2e;
+          margin-bottom: 0.5rem;
+        }
+
+        p {
+          color: #6c757d;
+          margin-bottom: 0;
+          line-height: 1.6;
+        }
+      }
+    }
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+
+    .stat-box {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      padding: 2.5rem 2rem;
+      border-radius: 15px;
+      text-align: center;
+      transition: all 0.3s ease;
+
+      &:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      }
+
+      h3 {
+        font-size: 3rem;
+        font-weight: 800;
+        color: #ffa500;
+        margin-bottom: 0.5rem;
+      }
+
+      p {
+        color: rgba(255, 255, 255, 0.9);
+        margin-bottom: 0;
+        font-weight: 500;
+      }
+    }
+  }
+}
+
+// CTA Section
+.cta-section {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+  color: #fff;
+
+  .cta-title {
+    font-size: 2.75rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+
+  .cta-text {
+    font-size: 1.25rem;
+    opacity: 0.95;
+    margin-bottom: 2rem;
+  }
+
+  .btn-light {
+    padding: 1rem 3rem;
+    font-weight: 700;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    border: 2px solid #fff;
+
+    &:hover {
+      background: #fff;
+      color: #ffa500;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: 3rem 0 2rem;
+
+    .page-title {
+      font-size: 2rem;
+    }
+  }
+
+  .why-choose-section .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .cta-section .cta-title {
+    font-size: 2rem;
+  }
+}

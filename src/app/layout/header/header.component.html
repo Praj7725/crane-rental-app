@@ -1,0 +1,44 @@
+<header class="header sticky-top">
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" routerLink="/">
+        <span class="brand-icon">🏗️</span>
+        <span class="brand-text">Premium Cranes</span>
+      </a>
+      
+      <button 
+        class="navbar-toggler" 
+        type="button" 
+        (click)="toggleMenu()"
+        [attr.aria-expanded]="isMenuOpen">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" [class.show]="isMenuOpen">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" (click)="closeMenu()">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/about" routerLinkActive="active" (click)="closeMenu()">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/services" routerLinkActive="active" (click)="closeMenu()">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/equipments" routerLinkActive="active" (click)="closeMenu()">Equipments</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/safety" routerLinkActive="active" (click)="closeMenu()">Safety</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/clients" routerLinkActive="active" (click)="closeMenu()">Clients</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>

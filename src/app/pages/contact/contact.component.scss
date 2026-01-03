@@ -1,0 +1,324 @@
+// ============================================
+// src/app/pages/contact/contact.component.scss
+// ============================================
+
+// Page Header
+.page-header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 5rem 0 3rem;
+  color: #fff;
+  text-align: center;
+
+  .page-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+
+  .page-subtitle {
+    font-size: 1.25rem;
+    opacity: 0.9;
+  }
+}
+
+// Contact Info Section
+.contact-info-section {
+  padding: 5rem 0 3rem;
+  background: #f8f9fa;
+
+  .info-card {
+    background: #fff;
+    padding: 2.5rem 2rem;
+    border-radius: 20px;
+    text-align: center;
+    height: 100%;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(0, 0, 0, 0.05);
+
+    &:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+      border-color: #ffa500;
+
+      .info-icon {
+        transform: scale(1.15);
+      }
+    }
+
+    .info-icon {
+      font-size: 3.5rem;
+      margin-bottom: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    .info-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+    }
+
+    .info-details {
+      p {
+        color: #6c757d;
+        margin-bottom: 0.5rem;
+        line-height: 1.6;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}
+
+// Contact Main Section
+.contact-main-section {
+  padding: 3rem 0 5rem;
+  background: #f8f9fa;
+
+  .contact-form-wrapper {
+    background: #fff;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    .form-title {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 0.5rem;
+    }
+
+    .form-subtitle {
+      color: #6c757d;
+      margin-bottom: 2rem;
+    }
+
+    .alert-success {
+      background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+      border: 1px solid #28a745;
+      border-radius: 10px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 1.5rem;
+      color: #155724;
+    }
+
+    .form-label {
+      font-weight: 600;
+      color: #1a1a2e;
+      margin-bottom: 0.5rem;
+    }
+
+    .form-control {
+      padding: 0.875rem 1.25rem;
+      border: 2px solid #e9ecef;
+      border-radius: 10px;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+
+      &:focus {
+        border-color: #ffa500;
+        box-shadow: 0 0 0 0.2rem rgba(255, 165, 0, 0.15);
+      }
+
+      &.is-invalid {
+        border-color: #dc3545;
+        
+        &:focus {
+          box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.15);
+        }
+      }
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .invalid-feedback {
+      display: block;
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+      border: none;
+      padding: 1rem 2rem;
+      font-weight: 700;
+      border-radius: 50px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(255, 165, 0, 0.4);
+      }
+
+      &:active {
+        transform: translateY(0);
+      }
+    }
+  }
+
+  .map-wrapper {
+    .map-title {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1.5rem;
+    }
+
+    .map-container {
+      margin-bottom: 2rem;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+      border-radius: 15px;
+      overflow: hidden;
+    }
+
+    .quick-contact {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+      h4 {
+        font-size: 1.35rem;
+        font-weight: 700;
+        color: #1a1a2e;
+        margin-bottom: 1.5rem;
+        text-align: center;
+      }
+
+      .quick-buttons {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+
+        .btn {
+          flex: 1;
+          padding: 0.875rem 1.5rem;
+          font-weight: 600;
+          border-radius: 50px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 0.5rem;
+          transition: all 0.3s ease;
+          min-width: 150px;
+
+          .icon {
+            font-size: 1.25rem;
+          }
+
+          &.btn-outline-primary {
+            border: 2px solid #ffa500;
+            color: #ffa500;
+
+            &:hover {
+              background: #ffa500;
+              color: #fff;
+              transform: translateY(-2px);
+              box-shadow: 0 5px 15px rgba(255, 165, 0, 0.3);
+            }
+          }
+
+          &.btn-success {
+            background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+            border: none;
+
+            &:hover {
+              transform: translateY(-2px);
+              box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// CTA Section
+.cta-section {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #fff;
+
+  .cta-title {
+    font-size: 2.75rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+
+  .cta-text {
+    font-size: 1.25rem;
+    opacity: 0.9;
+    margin-bottom: 3rem;
+  }
+
+  .cta-stats {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+
+    .stat-item {
+      text-align: center;
+
+      h3 {
+        font-size: 3rem;
+        font-weight: 800;
+        color: #ffa500;
+        margin-bottom: 0.5rem;
+      }
+
+      p {
+        font-size: 1.1rem;
+        opacity: 0.9;
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: 3rem 0 2rem;
+
+    .page-title {
+      font-size: 2rem;
+    }
+  }
+
+  .contact-main-section {
+    .contact-form-wrapper {
+      padding: 2rem 1.5rem;
+
+      .form-title {
+        font-size: 1.5rem;
+      }
+    }
+
+    .map-wrapper .quick-contact .quick-buttons {
+      flex-direction: column;
+
+      .btn {
+        width: 100%;
+      }
+    }
+  }
+
+  .cta-section {
+    .cta-title {
+      font-size: 2rem;
+    }
+
+    .cta-stats {
+      gap: 2rem;
+
+      .stat-item h3 {
+        font-size: 2rem;
+      }
+    }
+  }
+}
